@@ -20,4 +20,4 @@ In order to compile the API, you will need:
 
 You can find examples in the source code. Explore them only here in the following link:
 
-http://code.google.com/p/engineerica-dev/source/browse/trunk/api/src/EngineericaApi.Example/Main.cs
+https://github.com/diegojancic/engineerica-dev/blob/master/api/src/EngineericaApi.Example/Main.cs
